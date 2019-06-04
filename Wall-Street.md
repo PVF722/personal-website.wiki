@@ -1,0 +1,1 @@
+<img src="https://news.artnet.com/app/news-upload/2014/12/arturo-di-modica-charging-bull-e1418745625614.jpg" alt="" title="">
